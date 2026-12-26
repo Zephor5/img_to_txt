@@ -17,4 +17,4 @@ Dependencies
 
 ### Licence
 
-	Mozilla
+[Custom license with Anthropic exclusion](LICENSE)
